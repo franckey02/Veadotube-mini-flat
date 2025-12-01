@@ -5,7 +5,11 @@ veadotube mini is a lightweight, easy-to-use pngtuber app. if all you need is a 
 - add some spice to it! add additional images for eye-blinking, use animated images like GIFs, let your avatar shake or jump when they talk, all in one screen.
 - add more states! use unlimited additional slots for different expressions, and switch between them through shortcuts using your mouse, keyboard, gamepad, MIDI controller, etc.
 - it's integrated! use devices like the Stream Deck (or write your own WebSocket client) to control states and push-to-talk settings.
-
+# INSTALAR VEADOTUBE FLATPAK
+```
+wget https://github.com/franckey02/Veadotube-mini-flat/raw/refs/heads/main/veadotube-mini.flatpak
+flatpak install ./veadotube-mini.flatpak
+``
 # COMPILACION DEL FLATPAK
 - Agregar Flathub (si no lo has hecho)
 ``` 

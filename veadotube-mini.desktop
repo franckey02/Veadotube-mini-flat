@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Veadotube Mini
+Comment=Interactive virtual avatar software
+Exec=veadotube-mini
+Icon=com.veado.veadotubemini
+Terminal=false
+Categories=AudioVideo;Graphics;
+StartupNotify=true
+

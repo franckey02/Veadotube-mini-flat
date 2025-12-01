@@ -1,0 +1,36 @@
+{
+  "app-id": "com.veado.veadotubemini",
+  "runtime": "org.freedesktop.Platform",
+  "runtime-version": "24.08",
+  "sdk": "org.freedesktop.Sdk",
+  "command": "veadotube-mini",
+  "finish-args": [
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=dri",
+    "--share=ipc",
+    "--socket=pulseaudio",
+    "--filesystem=home"
+  ],
+  "modules": [
+    {
+      "name": "veadotube-mini",
+      "buildsystem": "simple",
+      "build-commands": [
+        "install -Dm755 veadotube-mini /app/bin/veadotube-mini",
+        "mkdir -p /app/bin/lib",
+        "cp -r lib/* /app/bin/lib/",
+        "mkdir -p /app/share/veadotube-mini/text",
+        "cp -r text/* /app/share/veadotube-mini/text/",
+        "install -Dm644 veadotube.svg /app/share/icons/hicolor/scalable/apps/com.veado.veadotubemini.svg",
+        "install -Dm644 veadotube-mini.desktop /app/share/applications/com.veado.veadotubemini.desktop"
+      ],
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ]
+    }
+  ]
+}

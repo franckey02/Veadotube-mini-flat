@@ -9,7 +9,7 @@ veadotube mini is a lightweight, easy-to-use pngtuber app. if all you need is a 
 ```
 wget https://github.com/franckey02/Veadotube-mini-flat/raw/refs/heads/main/veadotube-mini.flatpak
 flatpak install ./veadotube-mini.flatpak
-``
+```  
 # COMPILACION DEL FLATPAK
 - Agregar Flathub (si no lo has hecho)
 ``` 
